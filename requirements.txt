@@ -1,0 +1,12 @@
+SpeechRecognition
+pyttsx3
+pycaw
+comtypes
+psutil
+pyautogui
+pyperclip
+screen-brightness-control
+edge-tts
+pystray
+pillow
+tzdata
